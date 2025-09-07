@@ -1,0 +1,116 @@
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo {
+  user-select: none;
+}
+
+nav.navbar .nav-link {
+  color: #333;
+}
+
+nav.navbar .nav-link:hover,
+nav.navbar .nav-link.active {
+  color: #dc3545;
+}
+
+.navbar-nav > li > a > i {
+  font-size: 0.75rem;
+}
+
+
+.product-thumb {
+  cursor: pointer;
+  max-width: 70px;
+  border: 1px solid #eee;
+  transition: border-color 0.3s ease;
+}
+.product-thumb.active,
+.product-thumb:hover {
+  border-color: #dc3545;
+  box-shadow: 0 0 8px rgba(220, 53, 69, 0.5);
+}
+
+.product-main-img {
+  max-height: 450px;
+  object-fit: contain;
+}
+
+.color-options img {
+  cursor: pointer;
+  max-width: 50px;
+  transition: box-shadow 0.3s ease;
+}
+.color-options img.active,
+.color-options img:hover {
+  box-shadow: 0 0 10px #dc3545;
+  border-color: #dc3545 !important;
+}
+
+
+.btn-quantity {
+  width: 40px;
+  user-select: none;
+}
+
+
+.special-offer i {
+  font-size: 1.2rem;
+  margin-right: 8px;
+}
+
+.bg-lightgreen {
+  background-color: #d6f0df;
+}
+
+
+.related-product {
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.25s ease;
+  position: relative;
+}
+.related-product:hover {
+  transform: translateY(-8px);
+}
+.related-product .related-icons {
+  transition: opacity 0.3s ease;
+}
+.related-product:hover .related-icons {
+  opacity: 1 !important;
+}
+.related-icons a {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  color: #444;
+}
+.nav-tabs .nav-link {
+  border: none;
+  color: #555;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-right: 1rem;
+}
+.nav-tabs .nav-link.active {
+  border-bottom: 3px solid #000;
+  color: #000;
+  font-weight: 700;
+}
+
+
+#btnBackToTop {
+  display: none;
+  z-index: 1100;
+}
+
+@media (max-width: 767.98px) {
+  .color-options img {
+    max-width: 40px;
+  }
+
+  .product-main-img {
+    max-height: 300px;
+  }
+}

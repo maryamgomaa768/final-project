@@ -1,0 +1,85 @@
+
+.logo-accent {
+  color: #d33633; 
+}
+.btn-black {
+  background-color: #000;
+  color: #fff;
+  border: none;
+}
+
+.btn-black:hover,
+.btn-black:focus {
+  background-color: #333;
+  color: #fff;
+}
+
+.color-square {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1px solid #ddd;
+}
+
+.card.position-relative:hover .product-actions {
+  opacity: 1;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.product-actions button {
+  width: 30px;
+  height: 30px;
+}
+
+.brand-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.brand-list::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 3px;
+}
+#backToTopBtn {
+  display: none; 
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: #000;
+  border: none;
+  color: white;
+  padding: 0.5rem 0.6rem;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  z-index: 1030;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#backToTopBtn:hover,
+#backToTopBtn:focus {
+  background-color: #444;
+}
+
+
+.small {
+  font-size: 0.875rem;
+}
+
+.breadcrumb a {
+  color: #6c757d;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.badge.bg-danger {
+  font-weight: 600;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    display: none !important;
+  }
+}

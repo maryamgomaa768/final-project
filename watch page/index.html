@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <title>Apple Watch Series 9 - Merto</title>
+  
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center py-2">
+      <a href="#" class="d-flex align-items-center mb-2 mb-lg-0 text-dark text-decoration-none fs-3 fw-bold logo">
+        M<span class="text-danger">e</span>rto
+      </a>
+      <div class="d-none d-md-flex align-items-center gap-3 fs-6">
+        <i class="bi bi-telephone"></i>
+        <span>Contact us 24/7 <strong>(+92) 3942 7879</strong></span>
+      </div>
+      <form class="d-none d-md-flex input-group w-auto border rounded">
+        <select class="form-select border-0" aria-label="All Categories">
+          <option selected>All Categories</option>
+          <option value="1">Electronics</option>
+          <option value="2">Fashion</option>
+          <option value="3">Gadgets</option>
+          <option value="4">Office</option>
+        </select>
+        <input type="search" class="form-control border-0" placeholder="Search for products" aria-label="Search"/>
+        <button class="btn btn-dark px-3" type="submit"><i class="bi bi-search text-white"></i></button>
+      </form>
+      <div class="d-flex align-items-center gap-3 fs-5">
+        <div class="dropdown">
+          <button class="btn d-flex align-items-center gap-1 text-dark border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <img src="https://flagcdn.com/us.svg" alt="English" width="20" /> English <i class="bi bi-chevron-down"></i>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/de.svg" width="20" /> Deutsch</a></li>
+            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/fr.svg" width="20" /> Français</a></li>
+          </ul>
+        </div>
+        <div class="dropdown">
+          <button class="btn d-flex align-items-center gap-1 text-dark border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            USD <i class="bi bi-chevron-down"></i>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">EUR</a></li>
+            <li><a class="dropdown-item" href="#">GBP</a></li>
+          </ul>
+        </div>
+        <a href="#" class="text-dark position-relative" title="Account"><i class="bi bi-person fs-5"></i></a>
+        <a href="#" class="text-dark position-relative" title="Wishlist">
+          <i class="bi bi-heart fs-5"></i>
+          <span class="badge bg-danger position-absolute top-0 start-100 translate-middle px-1">0</span>
+        </a>
+        <a href="#" class="text-dark position-relative" title="Cart">
+          <i class="bi bi-cart fs-5"></i>
+          <span class="badge bg-danger position-absolute top-0 start-100 translate-middle px-1">0</span>
+        </a>
+      </div>
+    </div>
+
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-top border-bottom">
+      <div class="container">
+        <button 
+          class="navbar-toggler" 
+          type="button" 
+          data-bs-toggle="collapse" 
+          data-bs-target="#navbarSupportedContent" 
+          aria-controls="navbarSupportedContent" 
+          aria-expanded="false" 
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="d-flex align-items-center me-3 d-lg-none">
+          <button class="btn btn-outline-secondary" type="button" id="btnCategoriesToggle" aria-label="Toggle Categories">
+            <i class="bi bi-list"></i> SHOP BY CATEGORIES
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 align-items-center gap-3 fw-semibold">
+            <li><a class="nav-link" href="#">Homepages <i class="bi bi-caret-down-fill"></i></a></li>
+            <li><a class="nav-link" href="#">Categories <i class="bi bi-caret-down-fill"></i></a></li>
+            <li><a class="nav-link" href="#">Products <i class="bi bi-caret-down-fill"></i></a></li>
+            <li><a class="nav-link" href="#">Pages <i class="bi bi-caret-down-fill"></i></a></li>
+            <li><a class="nav-link" href="#">About us</a></li>
+            <li><a class="nav-link" href="#">Blog</a></li>
+            <li><a class="nav-link d-flex align-items-center gap-1" href="#"><i class="bi bi-ticket-perforated"></i> Best Discount</a></li>
+            <li><a class="nav-link" href="#">Recently viewed <i class="bi bi-caret-down-fill"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  
+  <nav aria-label="breadcrumb" class="container mt-3">
+    <ol class="breadcrumb small mb-0">
+      <li class="breadcrumb-item"><a href="#">Home</a></li>
+      <li class="breadcrumb-item"><a href="#">Shop</a></li>
+      <li class="breadcrumb-item"><a href="#">Electronic</a></li>
+      <li class="breadcrumb-item"><a href="#">Apple</a></li>
+      <li class="breadcrumb-item active" aria-current="page">
+        Apple Watch Series 9 GPS 45mm, Aluminum Case with Sport Band
+      </li>
+    </ol>
+  </nav>
+  <section class="container my-4">
+    <div class="row gx-4">
+      <div class="col-2 d-none d-md-block">
+        <div class="d-flex flex-column gap-3">
+          <img src="electronic-14-300x300.jpg" alt="Watch Brown" class="img-thumbnail product-thumb active" data-large="https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=600&q=80" />
+          <img src="electronic-14-300x300.jpg" alt="Watch Black" class="img-thumbnail product-thumb" data-large="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" />
+          <img src="electronic-14-2-300x300.jpg" alt="Watch Blue" class="img-thumbnail product-thumb" data-large="https://images.unsplash.com/photo-1518544905227-6fc802a1beee?auto=format&fit=crop&w=600&q=80" />
+          <img src="electronic-14-2-300x300.jpg" alt="Watch Silver" class="img-thumbnail product-thumb" data-large="https://images.unsplash.com/photo-1504704911896-74d3e1d61526?auto=format&fit=crop&w=600&q=80" />
+        </div>
+      </div>
+
+  
+      <div class="col-10 col-md-5 position-relative text-center">
+        <span class="badge bg-danger position-absolute top-0 start-0 m-3 px-3 py-2 rounded-2">-6%</span>
+        <img src="electronic-14-2-300x300.jpg" alt="Apple Watch Series 9" id="mainProductImage" class="img-fluid rounded-3 shadow product-main-img" />
+        <button aria-label="Fullscreen" class="btn btn-light border position-absolute top-0 end-0 m-3 px-2 py-1 rounded-3 shadow-sm" id="btnFullscreen"><i class="bi bi-arrows-fullscreen fs-5"></i></button>
+      </div>
+
+      <div class="col-md-5 mt-4 mt-md-0">
+        <small class="text-muted">Apple</small>
+        <h2 class="fw-bold">Apple Watch Series 9 GPS 45mm, Aluminum Case with Sport Band</h2>
+        
+  
+        <div class="d-flex align-items-center gap-2">
+          <div class="text-warning fs-5">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+          <small class="text-secondary">(4.50 &nbsp; 2 Reviews) &nbsp; <a href="#" class="text-decoration-underline">Write a review</a></small>
+        </div>
+
+      
+        <ul class="list-unstyled mt-3">
+          <li><i class="bi bi-check2-circle text-success"></i> WatchOS</li>
+          <li><i class="bi bi-check2-circle text-success"></i> Memory 32 GB</li>
+          <li><i class="bi bi-check2-circle text-success"></i> Battery Lithium</li>
+        </ul>
+
+    
+        <div class="d-flex align-items-center gap-3 fs-4 mt-4">
+          <span class="fw-bold text-dark">$890</span>
+          <del class="text-muted fs-5">$950</del>
+          
+        
+          <div class="d-flex gap-2 ms-auto countdown">
+            <div class="bg-danger text-white px-2 py-1 rounded">841</div>
+            <div class="bg-danger text-white px-2 py-1 rounded">08</div>
+            <div class="bg-danger text-white px-2 py-1 rounded">10</div>
+            <div class="bg-danger text-white px-2 py-1 rounded">12</div>
+          </div>
+        </div>
+
+        <span class="badge bg-success mt-2">In stock</span>
+
+    
+        <div class="mt-4">
+          <label class="form-label fw-semibold mb-2">Color:</label>
+          <div class="d-flex gap-2 flex-wrap color-options">
+            <img src="electronic-14-2-300x300.jpg" alt="Black" class="border p-1 rounded product-color active" />
+            <img src="electronic-14-2-300x300.jpg" alt="Brown" class="border p-1 rounded product-color" />
+            <img src="electronic-14-300x300.jpg" alt="Blue" class="border p-1 rounded product-color" />
+            <img src="electronic-14-300x300.jpg" alt="Silver" class="border p-1 rounded product-color" />
+          </div>
+        </div>
+
+  
+        <div class="input-group mt-3" style="max-width:200px;">
+          <button class="btn btn-outline-secondary btn-quantity" id="btnDecrement" type="button">-</button>
+          <input type="text" class="form-control text-center" id="inputQuantity" value="1" readonly />
+          <button class="btn btn-outline-secondary btn-quantity" id="btnIncrement" type="button">+</button>
+        </div>
+
+        <div class="d-flex gap-2 mt-3">
+          <button class="btn btn-secondary flex-grow-1" disabled>+ ADD TO CART</button>
+          <button class="btn btn-danger flex-grow-1">BUY NOW</button>
+        </div>
+        <div class="mt-3 d-flex gap-4 text-muted small">
+          <a href="#" class="d-flex gap-1 align-items-center text-muted text-decoration-none"><i class="bi bi-heart"></i> Add to wishlist</a>
+          <a href="#" class="d-flex gap-1 align-items-center text-muted text-decoration-none"><i class="bi bi-shuffle"></i> Add to compare</a>
+        </div>
+        <div class="border rounded p-3 mt-4 small special-offer">
+          <strong>Special offer</strong>
+          <ul class="mb-0 mt-2 ps-3">
+            <li>
+              <i class="bi bi-wallet2"></i> 10% off, maximum $20 when paying with <strong>PAYPAL</strong>
+            </li>
+            <li>
+              <i class="bi bi-gift"></i> 50% off or More iPad Cases, Covers & Keyboard Folios
+            </li>
+          </ul>
+        </div>
+        <p class="small mt-4 mb-1"><strong>SKU</strong>: WHY91OSQCW</p>
+        <p class="small"><strong>Categories</strong>: <a href="#" class="text-decoration-none link-dark">Apple</a>, <a href="#" class="text-decoration-none link-dark">Smartwatch</a>
+        <div class="d-flex gap-3 small text-muted">
+          <a href="#" class="text-muted" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-muted" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+          <a href="#" class="text-muted" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-muted" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cashback-banner bg-lightgreen py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <div>
+        <h5 class="fw-bold mb-1">Earn Cash Back For The Things <br />You Buy Every Where</h5>
+        <small>
+          Application via Merto. <a href="#" class="text-decoration-underline">Terms &amp; Conditions.</a>
+        </small>
+      </div>
+      <button class="btn btn-success px-4 py-2">VIEW MORE</button>
+      <div class="d-flex align-items-center gap-3">
+        <img src="visa" alt="Visa" width="60" />
+        <img src="mastercard" alt="Mastercard" width="60" />
+        <img src="amerca.jpg" alt="American Express" width="60" />
+        <img src="pay.jpg" alt="Paypal" width="60" />
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="container mt-5">
+    <ul class="nav nav-tabs" id="productTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active fw-bold" id="desc-tab" data-bs-toggle="tab" data-bs-target="#desc" type="button" role="tab">Description</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link fw-semibold text-secondary" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs" type="button" role="tab">Specifications</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link fw-semibold text-secondary" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab">Reviews (2)</button>
+      </li>
+    </ul>
+
+    <div class="tab-content py-4" id="productTabContent">
+    
+      <div class="tab-pane fade show active" id="desc" role="tabpanel" aria-labelledby="desc-tab">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center mb-4 mb-md-0">
+            <img src="electronic-14-2-300x300.jpg" alt="Apple M2 Chip" class="img-fluid rounded" />
+          </div>
+          <div class="col-md-4">
+            <h3 class="fw-bold">8-core <small class="d-block fs-6 fw-normal text-secondary">CPU</small></h3>
+            <h3 class="fw-bold mt-3">10-core <small class="d-block fs-6 fw-normal text-secondary">GPU</small></h3>
+            <h3 class="fw-bold mt-3">16-core <small class="d-block fs-6 fw-normal text-secondary">Neural Engine</small></h3>
+          </div>
+          <div class="col-md-4">
+            <p>
+              A complete movie studio in your hands. The high-performance media engine on M2 accelerates ProRes encode and decode. So you can convert video projects to ProRes up to 3x faster than before.
+            </p>
+            <p>
+              ProRes video capture. Now you can capture ProRes video using the image signal processor in M2 and advanced cameras on iPad Pro. Five studio-quality microphones and four-speaker audio with support for Dolby Atmos let you record and deliver theater-like sound. And with Final Cut Pro for iPad, you can capture in ProRes and get the highest video quality with amazing real-time performance for tasks like multistream editing.
+            </p>
+          </div>
+        </div>
+
+        
+        <div class="row align-items-center mt-5">
+          <div class="col-md-6 order-md-1 order-2">
+            <h2 class="fw-bold mb-4">Apple Pencil</h2>
+            <p>
+              With the power of Apple Pencil (2nd generation), iPad Pro transforms into an immersive drawing canvas and the world’s best note-taking device. It sets the standard for how drawing, marking up documents, and even filling in text fields should feel — intuitive, precise, and magical.
+            </p>
+            <button class="btn btn-dark mt-3 px-4">LEARN MORE ABOUT APPLE PENCIL</button>
+          </div>
+          <div class="col-md-6 order-md-2 order-1 text-center">
+            <img src="product-detail-3-1.png" alt="Apple Pencil" class="img-fluid shadow-lg" style="max-height:350px;" />
+          </div>
+        </div>
+      </div>
+      
+    
+      <div class="tab-pane fade" id="specs" role="tabpanel" aria-labelledby="specs-tab">
+        <p>Specifications content goes here...</p>
+      </div>
+
+      <div class="tab-pane fade" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
+        <p>Reviews content goes here...</p>
+      </div>
+    </div>
+  </section>
+  <section class="container my-5">
+    <h4 class="fw-bold mb-4">Related products</h4>
+    
+    <div id="relatedProductsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="false">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row gx-3">
+            <div class="col-6 col-md-2">
+              <div class="card border-0 shadow-sm rounded-0 position-relative related-product">
+                <img src="electronic-77-300x300.jpg" class="card-img-top" alt="LG QNED TV" />
+                <div class="card-body p-2">
+                  <p class="card-title small mb-1">42-Inch Class OLED Evo 4K Processor Smart TV</p>
+                  <p class="card-text fw-bold">$536</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-2">
+              <div class="card border-0 shadow-sm rounded-0 position-relative related-product">
+                <img src="electronic-64-300x300.jpg" class="card-img-top" alt="Apple AirPods Max" />
+                <div class="card-body p-2">
+                  <p class="card-title small mb-1">Apple AirPods Max Wireless Over-Ear Headphones, Active Noise Cancelling</p>
+                  <p class="card-text fw-bold">$510</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-2">
+              <div class="card border-0 shadow-sm rounded-0 position-relative related-product d-flex justify-content-center align-items-center">
+              
+                <img src="electronic-77-300x300.jpg" class="card-img-top" alt="HP All-in-one" />
+                <div class="card-body p-2 position-relative overflow-hidden">
+                  <p class="card-title small mb-1 fw-bold">HP All-in-one, Intel Core i5-1235U, Intel Iris XE Graphics</p>
+                  <p class="card-text fw-bold">$1,029</p>
+                  <div class="related-icons d-flex flex-column gap-2 position-absolute top-0 end-0 m-2 opacity-0">
+                    <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle" title="Wishlist"><i class="bi bi-heart"></i></a>
+                    <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle" title="Compare"><i class="bi bi-shuffle"></i></a>
+                    <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle" title="Search"><i class="bi bi-search"></i></a>
+                    <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle" title="Add to Cart"><i class="bi bi-cart"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-2">
+              <div class="card border-0 shadow-sm rounded-0 position-relative related-product position-relative">
+                <span class="position-absolute top-0 start-0 m-2 badge bg-danger">HOT</span>
+                <img src="electronic-64-300x300.jpg" class="card-img-top" alt="Portable Bluetooth Speaker" />
+                <div class="card-body p-2">
+                  <p class="card-title small mb-1">Portable Wireless Bluetooth Speaker, Water Resistant</p>
+                  <p class="card-text fw-bold">$115</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-2">
+              <div class="card border-0 shadow-sm rounded-0 position-relative related-product">
+                <img src="electronic-77-300x300.jpg" class="card-img-top" alt="Samsung LED TV" />
+                <div class="card-body p-2">
+                  <p class="card-title small mb-1">SAMSUNG 32-inch Class LED Smart FHD TV 1080P</p>
+                  <p class="card-text fw-bold">$227</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <button class="carousel-control-prev" type="button" data-bs-target="#relatedProductsCarousel" data-bs-slide="prev" aria-label="Previous">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#relatedProductsCarousel" data-bs-slide="next" aria-label="Next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+
+  <button type="button" class="btn btn-dark btn-sm position-fixed bottom-0 end-0 m-3" id="btnBackToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script src="script.js"></script>
+</body>
+</html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Footer Example</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    
+    .footer {
+      background-color: #1a1a1a;
+      color: #e0e0e0;
+      padding: 60px 30px 40px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 14px;
+    }
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    .footer a:hover {
+      color: #f03e3e;
+      text-decoration: none;
+    }
+    .footer .footer-logo {
+      font-weight: 700;
+      font-size: 28px;
+      color: white;
+      margin-bottom: 20px;
+      position: relative;
+    }
+    .footer .footer-logo .accent {
+      color: #f03e3e;
+      position: absolute;
+      font-size: 20px;
+      top: 6px;
+      right: -15px;
+      font-weight: 900;
+    }
+    .footer .contact-info {
+      font-size: 13px;
+      color: #b5b5b5;
+      line-height: 1.6;
+    }
+    .footer .contact-info .email,
+    .footer .contact-info .phone {
+      margin-top: 6px;
+      font-weight: 600;
+    }
+    .footer .footer-links h6 {
+      font-weight: 700;
+      color: white;
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+    .footer .footer-links ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .footer .footer-links ul li {
+      margin-bottom: 10px;
+    }
+    .footer .footer-links ul li a {
+      font-size: 14px;
+    }
+    .footer .subscribe-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: white;
+      margin-bottom: 15px;
+    }
+    .footer .subscribe-input-group input {
+      background-color: transparent;
+      border: 1px solid #555;
+      border-radius: 4px 0 0 4px;
+      color: #bbb;
+      padding: 8px 12px;
+    }
+    .footer .subscribe-input-group button {
+      background-color: transparent;
+      border: 1px solid #555;
+      border-left: none;
+      border-radius: 0 4px 4px 0;
+      color: #bbb;
+      padding: 8px 15px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .footer .subscribe-input-group button:hover {
+      background-color: #f03e3e;
+      border-color: #f03e3e;
+      color: white;
+    }
+    .footer .social-icons a {
+      color: #b5b5b5;
+      font-size: 20px;
+      margin-right: 15px;
+      transition: color 0.3s ease;
+    }
+    .footer .social-icons a:hover {
+      color: #f03e3e;
+    }
+    .footer .bottom-box {
+      border-top: 1px solid #333;
+      margin-top: 40px;
+      padding-top: 25px;
+      display: flex;
+      gap: 20px;
+      color: #b5b5b5;
+      font-size: 14px;
+      flex-wrap: wrap;
+    }
+    .footer .bottom-box > div {
+      flex: 1;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      min-width: 220px;
+    }
+    .footer .bottom-box svg {
+      font-size: 24px;
+      color: #f03e3e;
+    }
+    .footer .bottom-box .text {
+      line-height: 1.3;
+    }
+    .footer .bottom-box .text a {
+      color: #ccc;
+      font-weight: 600;
+      font-size: 13px;
+      text-decoration: underline;
+    }
+  </style>
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+</head>
+<body>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4">
+        
+        <div class="col-md-3">
+          <div class="footer-logo">
+          
+          </div>
+          <div class="contact-info">
+            <p><i class="bi bi-geo-alt-fill me-2"></i>29 SE 2nd Ave, Miami<br>Florida 33131, United States</p>
+            <p><i class="bi bi-envelope-fill me-2"></i>info@example.com</p>
+            <p class="phone fw-bold" style="font-size: 18px;">(+92) 3942 7879</p>
+          </div>
+        </div>
+
+    
+        <div class="col-md-2 footer-links">
+          <h6>SHOPPING</h6>
+          <ul>
+            <li><a href="#">Wishlist</a></li>
+            <li><a href="#">Shop by Brand</a></li>
+            <li><a href="#">Offers</a></li>
+            <li><a href="#">Track order</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2 footer-links">
+          <h6>INFOMATION</h6>
+          <ul>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+
+        
+        <div class="col-md-2 footer-links">
+          <h6>ACCOUNT</h6>
+          <ul>
+            <li><a href="#">Cart</a></li>
+            <li><a href="#">My account</a></li>
+            <li><a href="#">My orders</a></li>
+            <li><a href="#">Wishlist</a></li>
+            <li><a href="#">Affiliate Program</a></li>
+          </ul>
+        </div>
+
+        
+        <div class="col-md-3">
+          <h6 class="subscribe-title">Let’s keep in touch</h6>
+          <form class="subscribe-input-group mb-3 d-flex" onsubmit="event.preventDefault();">
+            <input type="email" class="form-control" placeholder="enter your email address" />
+            <button type="submit"><i class="bi bi-arrow-right"></i></button>
+          </form>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" aria-label="X"><i class="bi bi-x"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="bottom-box mt-5">
+        <div>
+          <i class="bi bi-telephone-fill"></i>
+          <div class="text">
+            <strong>Didn't find what you were looking for?</strong><br /><a href="#">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <i class="bi bi-emoji-smile"></i>
+          <div class="text">
+            <strong>How can we help you today?</strong><br /><a href="#">Help Center</a>
+          </div>
+        </div>
+        <div>
+          <i class="bi bi-life-preserver"></i>
+          <div class="text">
+            <strong>We'd love to hear what you think!</strong><br /><a href="#">Give Feedback</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

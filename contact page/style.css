@@ -1,0 +1,73 @@
+
+
+
+.navbar-brand span.text-danger {
+    border-top-width: 3px !important;
+    border-top-style: solid !important;
+    border-top-color: #dc3545 !important;
+}
+
+
+.live-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #24a148;
+    border-radius: 50%;
+    margin-right: 6px;
+    position: relative;
+    top: 2px;
+}
+
+form input.form-control,
+form textarea.form-control {
+    background-color: #E8EBED;
+    border: none;
+}
+
+form input.form-control:focus,
+form textarea.form-control:focus {
+    box-shadow: none;
+    border: 1px solid #000;
+}
+
+
+.btn.btn-dark {
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+
+.bi-telephone,
+.bi-chat-square-text,
+.bi-envelope,
+.bi-person-plus {
+    color: #000;
+}
+
+
+.btn:focus {
+    box-shadow: none !important;
+}
+.position-relative .badge {
+    font-size: 0.6rem;
+    min-width: 15px;
+    min-height: 15px;
+    line-height: 1;
+    padding: 0.2em 0.4em;
+}
+
+
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1.75rem;
+    }
+}
+
+.container-fluid .bi {
+    vertical-align: middle;
+}
+
+.navbar-nav .nav-link.dropdown-toggle {
+    cursor: pointer;
+}
